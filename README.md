@@ -1,6 +1,5 @@
 # Lean proofs of three OEIS conjectures
 
-
 Three statements that the [OEIS](https://oeis.org) still lists as conjectures (checked 15 December 2026), proved in
 Lean 4 with Mathlib. An automated theorem prover I built found each proof, and Lean's kernel checked every step.
 

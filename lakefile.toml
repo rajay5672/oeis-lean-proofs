@@ -10,4 +10,4 @@ rev = "v4.33.1"
 # Each proof is its own module. They are built separately (they reuse short names like `a`), never imported together.
 [[lean_lib]]
 name = "OeisProofs"
-globs = ["OeisProofs.*"]
+roots = ["OeisProofs.A180049", "OeisProofs.A220670", "OeisProofs.A260876"]
