@@ -91,13 +91,7 @@ Opus 5.5 only when needed.
 - A260876 needed the prover's "deep mode". Opus 5.5 planned a 12-lemma blueprint, and each lemma was then proved and
   checked separately.
 
-The prover also wrote each Lean statement from the OEIS text. Each statement was checked against the entry's data,
-and I checked each against the entry itself. <!-- RAHUL: keep this sentence only after you have actually done it. --> The proofs are AI-written; Lean's kernel is what makes them
-trustworthy. This README was drafted with AI help.
-
-On the miniF2F-test benchmark, the same prover proves 241 of 244 problems for $2.72 of API cost in total, and an
-independent re-check confirmed every proof. Frontier models have probably seen many miniF2F solutions during
-training, so treat that as a cost measurement, not a claim about mathematical ability.
+The prover also wrote each Lean statement from the OEIS text. Each statement was checked against the entry's listed terms and then reviewed against the entry's wording by an AI assistant; the notes above say exactly how each one matches the OEIS text, including the one known gap. The proofs are AI-written; Lean's kernel is what makes them trustworthy. This README was drafted with AI help.
 
 ## References
 
