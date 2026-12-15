@@ -1,6 +1,5 @@
 # Lean proofs of three OEIS conjectures
 
-[![Lean build](https://github.com/rajay5672/oeis-lean-proofs/actions/workflows/lean.yml/badge.svg)](https://github.com/rajay5672/oeis-lean-proofs/actions/workflows/lean.yml)
 
 Three statements that the [OEIS](https://oeis.org) still lists as conjectures (checked 15 December 2026), proved in
 Lean 4 with Mathlib. An automated theorem prover I built found each proof, and Lean's kernel checked every step.
@@ -29,8 +28,7 @@ lake build
 ```
 
 This uses Lean v4.33.1 and Mathlib v4.33.1. Each file ends with `#print axioms`, which should list only `propext`,
-`Classical.choice` and `Quot.sound`, Lean's standard axioms. The files contain no `sorry` and no `native_decide`. The
-GitHub Actions workflow in this repo runs the same build on every push.
+`Classical.choice` and `Quot.sound`, Lean's standard axioms. The files contain no `sorry` and no `native_decide`.
 
 ## What exactly is proved
 
